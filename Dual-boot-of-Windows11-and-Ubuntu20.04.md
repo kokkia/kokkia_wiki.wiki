@@ -11,3 +11,10 @@
 
 参考
 - https://cheerio-the-bear.hatenablog.com/entry/2020/12/28/023232
+
+# Install
+1. USBを挿す
+1. BIOSのBoot optionを変更
+1. 通常のインストールを選択
+1. windows boot manager以外の領域を選択
+* その他グラフィックなどの同時インストールを選ばないほうが無難
