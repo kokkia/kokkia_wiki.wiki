@@ -16,7 +16,8 @@ $ nvidia-smi
 ```
 ## エラー対処
 - NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver.　　
-　BIOSからsecure bootをoffにする
+
+BIOSからsecure bootをoffにする
 　
 
 
