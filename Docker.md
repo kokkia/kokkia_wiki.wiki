@@ -9,3 +9,11 @@ $ sudo reboot now
 ```
 参考
 - https://qiita.com/katoyu_try1/items/1bdaaad9f64af86bbfb7
+
+# GUI
+docker container内のGUIをhost側で表示する方法  
+hostのターミナルで  
+```
+$ xhost +local:root
+```
+.xprofileに記述すればデフォルトで起動できる
