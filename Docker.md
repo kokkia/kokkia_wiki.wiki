@@ -10,6 +10,19 @@ $ sudo reboot now
 参考
 - https://qiita.com/katoyu_try1/items/1bdaaad9f64af86bbfb7
 
+# Network
+### can0の確認方法
+- ifconfig -a
+
+### 上記で can0が見つからないとき  
+下記のオプション設定  
+- --privileged \(hostのデバイスへのアクセス権限)
+- --net host \(networkをhostと同じように)
+
+参考  
+- https://armadillo.atmark-techno.com/blog/10899/4191  
+- https://qiita.com/zembutsu/items/1da05cb6a60e1c5acc25  
+
 # GUI
 docker container内のGUIをhost側で表示する方法  
 hostのターミナルで  
