@@ -32,4 +32,4 @@ $ xhost +local:root
 .xprofileに記述すればデフォルトで起動できる
 
 # GPU関連
-- Dockerfileのcuda version > host PCのcuda versionにしないとnvidia-smiが表示されない
+- Dockerfileのcuda version >= host PCのcuda versionにしないとnvidia-smiが表示されない
