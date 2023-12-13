@@ -33,3 +33,4 @@ $ xhost +local:root
 
 # GPU関連
 - Dockerfileのcuda version >= host PCのcuda versionにしないとnvidia-smiが表示されない
+- `docker run --rm  -it --gpus all --runtime=nvidia` が必要
