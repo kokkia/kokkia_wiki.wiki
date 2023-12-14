@@ -33,4 +33,7 @@ $ xhost +local:root
 
 # GPU関連
 - Dockerfileのcuda version >= host PCのcuda versionにしないとnvidia-smiが表示されない
-- `docker run --rm  -it --gpus all --runtime=nvidia` が必要
+- `docker run --rm  -it --gpus all --runtime=nvidia` が必要  
+
+- Could not load dynamic library 'libcudart.so.11.0'
+- sudo apt install cuda-cudart-11-8 
