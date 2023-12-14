@@ -32,7 +32,7 @@ $ xhost +local:root
 .xprofileに記述すればデフォルトで起動できる
 
 # GPU関連
-- Dockerfileのcuda version >= host PCのcuda versionにしないとnvidia-smiが表示されない
+- Dockerfileのcuda version >= host PCのcuda versionにしないとnvidia-smiが表示されない  
 `docker run --rm  -it --gpus all --runtime=nvidia` が必要  
 
 - Could not load dynamic library 'libcudart.so.11.0'
