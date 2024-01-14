@@ -37,12 +37,12 @@ $ xhost +local:root
 
 - Could not load dynamic library 'libcudart.so.11.0'
 ```
-sudo apt install cuda-cudart-11-8 
+$ sudo apt install cuda-cudart-11-8 
 ```
 - docker: Error response from daemon: unknown or invalid runtime name: nvidia.  
-ホスト環境でnvidia-docker2を設定
+ホスト環境でnvidia-docker2を設定（参考：https://qiita.com/cinchan/items/0706f19c67eb30e0954f）
 ```
-sudo apt-get install nvidia-docker2 
-sudo systemctl daemon-reload
-sudo systemctl restart docker
+$ sudo apt-get install nvidia-docker2 
+$ sudo systemctl daemon-reload
+$ sudo systemctl restart docker
 ```
