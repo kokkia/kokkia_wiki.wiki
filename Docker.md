@@ -39,3 +39,10 @@ $ xhost +local:root
 ```
 sudo apt install cuda-cudart-11-8 
 ```
+- docker: Error response from daemon: unknown or invalid runtime name: nvidia.  
+ホスト環境でnvidia-docker2を設定
+```
+sudo apt-get install nvidia-docker2 
+sudo systemctl daemon-reload
+sudo systemctl restart docker
+```
