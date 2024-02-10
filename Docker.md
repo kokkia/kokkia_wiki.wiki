@@ -48,10 +48,10 @@ $ sudo systemctl restart docker
 ```
 # 研究室サーバーでの使用法
 1. sudo権限がない場合は、dockerをユーザーグループに追加してもらう
-```
-$ sudo gpasswd -a kokkia docker
-$ id kokkia # 確認
-```
+  ```
+  $ sudo gpasswd -a kokkia docker
+  $ id kokkia # 確認
+  ```
 1. 再起動
 1. グループ情報の更新
 ```
