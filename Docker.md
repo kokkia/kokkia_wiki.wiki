@@ -46,3 +46,22 @@ $ sudo apt-get install nvidia-docker2
 $ sudo systemctl daemon-reload
 $ sudo systemctl restart docker
 ```
+# 研究室サーバーでの使用法
+1. sudo権限がない場合は、dockerをユーザーグループに追加してもらう
+```
+$ sudo gpasswd -a kokkia docker
+$ id kokkia # 確認
+```
+1. 再起動
+1. グループ情報の更新
+```
+$ newgrp docker
+```
+1. docker確認
+```
+$ docker run hello-world
+```
+## 参考
+- https://qiita.com/katoyu_try1/items/1bdaaad9f64af86bbfb7
+- https://timesaving.hatenablog.com/entry/2022/06/25/150000
+
