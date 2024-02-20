@@ -1,0 +1,24 @@
+# gdbの使い方
+## ROS
+### build
+```
+$ catkin_make -DCMAKE_BUILD_TYPE=Debug 
+```
+### rosrun
+同じターミナル内で実行する場合
+```
+$ rosrun --prefix 'gdb --args' pkg_name node_name
+```
+### roslaunch
+```
+<launch>
+  <node pkg="pkg_name" type="node_name" name="name" launch-prefix="gdb --args"/>
+</launch>
+```
+### debug
+```
+$ run
+```
+## 参考
+- https://qiita.com/Nasupl_r/items/7610139628fc59d47cb5
+- https://qiita.com/arene-calix/items/a08363db88f21c81d351 
