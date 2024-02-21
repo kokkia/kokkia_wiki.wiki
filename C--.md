@@ -12,7 +12,7 @@ $ rosrun --prefix 'gdb --args' pkg_name node_name
 ### roslaunch
 ```
 <launch>
-  <node pkg="pkg_name" type="node_name" name="name" launch-prefix="gdb --args"/>
+  <node pkg="pkg_name" type="node_name" name="name" launch-prefix="xterm -e gdb --args"/>
 </launch>
 ```
 ### debug
