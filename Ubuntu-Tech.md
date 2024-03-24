@@ -4,3 +4,10 @@ powertopを入れて、auto-tuneを実行
 $ sudo apt install powertop
 $ sudo powertop --auto-tune
 ```
+
+## Dual bootでWindowsの時間がずれる問題の対処
+Linuxでハードウェアクロックの時間をlocal timeに設定する
+'''
+$ sudo timedatectl set-local-rtc 1
+'''
+- 参考：https://qiita.com/Juice/items/63279e93f818ba74312d
