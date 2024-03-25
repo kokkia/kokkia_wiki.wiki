@@ -11,3 +11,8 @@ Linuxでハードウェアクロックの時間をlocal timeに設定する
 $ sudo timedatectl set-local-rtc 1
 ```
 - 参考：https://qiita.com/Juice/items/63279e93f818ba74312d
+
+## gitのlocal branch 一括削除
+```
+$ git branch | grep {$name} | xargs git branch -d
+```
