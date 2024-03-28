@@ -1,17 +1,17 @@
 ## wifi on / off
 ```
-$ nmcl radio wifi on / off
+$ nmcli radio wifi on / off
 ```
 
 ## 利用可能なwifiリスト表示
 ```
-$ nmcl device wifi list
+$ nmcli device wifi list
 ```
 
 ## wifi接続
 ```
-$ nmcl device wifi connect $NAME --ask
+$ nmcli device wifi connect $NAME --ask
 ```
 ```
-$ nmcl device wifi connect $NAME password $PASS
+$ nmcli device wifi connect $NAME password $PASS
 ```
