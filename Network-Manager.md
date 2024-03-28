@@ -1,3 +1,8 @@
+## Installation
+```
+$ sudo apt install network-manager
+```
+
 ## wifi on / off
 ```
 $ nmcli radio wifi on / off
