@@ -2,7 +2,14 @@
 - https://docs.sylabs.io/guides/3.9/user-guide/quick_start.html#
 
 # docker imageからimage作成
-- version指定してubuntuをbuild
-  ```
-  $ sudo singularity build -s ubuntu.img docker://ubuntu:20.04
-  ```
+version指定してubuntuをbuild
+```
+$ sudo singularity build -s ubuntu.img docker://ubuntu:20.04
+$ sudo singularity shell --writable ubuntu.img # rootでログイン
+```
+writableモードでないとapt install等ができない
+
+# イメージの利用 
+```
+$ singularity shell ubuntu.img # rootでログイン
+```
