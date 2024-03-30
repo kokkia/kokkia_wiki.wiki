@@ -65,3 +65,5 @@ $ docker run hello-world
 - https://qiita.com/katoyu_try1/items/1bdaaad9f64af86bbfb7
 - https://timesaving.hatenablog.com/entry/2022/06/25/150000
 
+# hostのuid, gidとコンテナ内のuid, gidを一致させる
+- https://yaruki-strong-zero.hatenablog.jp/entry/docker_container_uid_gid
