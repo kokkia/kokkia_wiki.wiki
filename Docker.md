@@ -61,6 +61,7 @@ $ newgrp docker
 ```
 $ docker run hello-world
 ```
+このhello-worldの確認後に他のイメージのdocker runができるようになる。謎。
 ## 参考
 - https://qiita.com/katoyu_try1/items/1bdaaad9f64af86bbfb7
 - https://timesaving.hatenablog.com/entry/2022/06/25/150000
