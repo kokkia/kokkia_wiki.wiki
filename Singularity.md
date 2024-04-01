@@ -8,6 +8,10 @@ $ sudo singularity build -s ubuntu.img docker://ubuntu:20.04
 $ sudo singularity shell --writable ubuntu.img # rootでログイン
 ```
 writableモードでないとapt install等ができない
+# --writableモードでbindする方法
+```
+$ sudo singularity shell --writable --bind {$path}:/mnt ubuntu.img # rootでログイン
+```
 
 # イメージの利用 
 ```
