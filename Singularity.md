@@ -13,5 +13,5 @@ writableモードでないとapt install等ができない
 ```
 $ singularity shell ubuntu.img # rootでログイン
 ```
-ユーザーを作ればユーザーでログイン可能
-また、.bashrcをsourceするとshellが通常のubuntuと同じになる（理由は調査中）
+- ユーザーを作ればユーザーでログイン可能
+- .bashrcをsourceするとshellが通常のubuntuと同じになる（理由は調査中）
