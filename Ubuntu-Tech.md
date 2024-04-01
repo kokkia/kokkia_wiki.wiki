@@ -25,3 +25,13 @@ $ git branch | grep {$name} | xargs git branch -d
 $ gnome-screenshot
 ```
 --window, --areaなどのオプション選択可能
+
+## .bashrcの復元
+```
+$ cp /etc/skel/.bashrc .
+```
+
+## リダイレクトによる上書き禁止
+```
+$ set -o noclobber
+```
