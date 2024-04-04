@@ -1,0 +1,8 @@
+## 動画変換
+- [videoproc](https://jp.videoproc.com/edit-convert/free-video-speed-change-software.htm)
+
+## screen capture
+- simplescreenrecorder
+```
+$ sudo apt install simplescreenrecorder
+```
