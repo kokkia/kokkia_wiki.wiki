@@ -69,8 +69,37 @@ $ docker run hello-world
 # hostのuid, gidとコンテナ内のuid, gidを一致させる
 ## Dockerfileで指定
 - https://yaruki-strong-zero.hatenablog.jp/entry/docker_container_uid_gid
-## docker runで指定
+## docker runで指定(ただし、もともとの環境はもとのuidで作られているので、これは一時的にでも機能しない)
 ```
 $ docker run --rm -u=1000:1000
 ```
 - https://qiita.com/manabuishiirb/items/83d675afbf6b4eea90e4
+
+## コンテナ起動スクリプトサンプル
+```
+#!/bin/bash
+docker run --rm  -it --gpus all \
+    -u nvidia \
+    -e XMODIFIRES \
+    -e NVIDIA_DRIVER_CAPABILITIES=all \
+    -e DISPLAY=$DISPLAY \
+    -e WAYLAND_DISPLAY=$WAYLAND_DISPLAY \
+    -e XDG_RUNTIME_DIR=$XDG_RUNTIME_DIR \
+    -e QT_X11_NO_MITSHM=1 \
+    -v /tmp/.X11-unix:/tmp/.X11-unix \
+    -v /home/kokkia/k-ws:/home/nvidia/k-ws \
+    -v /media:/media \
+    -v /dev:/dev \
+    -v /tmp/.X11-unix:/tmp/.X11-uni \
+    -v /mnt/wslg:/mnt/wslg \
+    -w /home/nvidia \
+    --add-host localhost:127.0.0.1 \
+    --add-host <pc-name:ip-adress> \
+    --hostname kokkia \
+    --privileged \
+    --net host \
+    --name ubuntu20_tensorflow \
+    --runtime nvidia \
+    ubuntu20_tensorflow:latest
+
+```
