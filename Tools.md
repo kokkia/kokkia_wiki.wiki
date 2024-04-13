@@ -6,3 +6,8 @@
 ```
 $ sudo apt install simplescreenrecorder
 ```
+
+## 論文管理
+- zotero
+- Mendeley
+- notion
