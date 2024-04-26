@@ -20,3 +20,8 @@ $ nmcli device wifi connect $NAME --ask
 ```
 $ nmcli device wifi connect $NAME password $PASS
 ```
+
+## UI利用
+```
+$ sudo nmtui
+```
