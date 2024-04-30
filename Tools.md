@@ -11,3 +11,7 @@ $ sudo apt install simplescreenrecorder
 - zotero
 - Mendeley
 - notion
+
+## 論文検索
+- Google scholar
+- research rabbit
