@@ -15,3 +15,6 @@ $ sudo apt install simplescreenrecorder
 ## 論文検索
 - Google scholar
 - research rabbit
+
+## Markdown
+- typora
