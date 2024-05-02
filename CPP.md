@@ -20,6 +20,10 @@ $ rosrun --prefix 'gdb --args' pkg_name node_name
 ```
 $ run
 ```
+### back trace
+```
+$ bt
+```
 ## 参考
 - https://qiita.com/Nasupl_r/items/7610139628fc59d47cb5
 - https://qiita.com/arene-calix/items/a08363db88f21c81d351 
