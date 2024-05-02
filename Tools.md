@@ -6,6 +6,10 @@
 ```
 $ sudo apt install simplescreenrecorder
 ```
+- vlc
+```
+$ sudo apt install vlc
+```
 
 ## 論文管理
 - zotero
