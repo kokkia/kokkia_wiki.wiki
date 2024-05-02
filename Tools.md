@@ -6,6 +6,7 @@
 ```
 $ sudo apt install simplescreenrecorder
 ```
+## 動画再生
 - vlc
 ```
 $ sudo apt install vlc
