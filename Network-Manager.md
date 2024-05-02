@@ -15,10 +15,10 @@ $ nmcli device wifi list
 
 ## wifi接続
 ```
-$ nmcli device wifi connect $NAME --ask
+$ sudo nmcli device wifi connect $NAME --ask
 ```
 ```
-$ nmcli device wifi connect $NAME password $PASS
+$ sudo nmcli device wifi connect $NAME password $PASS
 ```
 
 ## UI利用
