@@ -14,12 +14,13 @@ $ sudo apt install vlc
 
 ## 論文管理
 - zotero
-- Mendeley
-- notion
+- [Notion](https://www.notion.so/ja-jp)
+- [Mendeley](https://www.mendeley.com/)
 
 ## 論文検索
 - Google scholar
 - research rabbit
+- [elicit](https://elicit.com/)
 
 ## Markdown
 - [typora](https://typora.io/#)
