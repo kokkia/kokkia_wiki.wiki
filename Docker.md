@@ -61,10 +61,16 @@ $ newgrp docker
 ```
 $ docker run hello-world
 ```
-このhello-worldの確認後に他のイメージのdocker runができるようになる。謎。
+このhello-worldの確認後に他のイメージのdocker runができるようになる。謎。　
+しかし、このままでは`docker ps`などのコマンドの権限がないので下記コマンドで権限付与
+```
+$ sudo chmod 666 /var/run/docker.sock
+```
+
 ## 参考
 - https://qiita.com/katoyu_try1/items/1bdaaad9f64af86bbfb7
 - https://timesaving.hatenablog.com/entry/2022/06/25/150000
+- https://qiita.com/Nw3965/items/8e75da0012cb7a451cc2
 
 # hostのuid, gidとコンテナ内のuid, gidを一致させる
 ## Dockerfileで指定
@@ -75,7 +81,7 @@ $ docker run --rm -u=1000:1000
 ```
 - https://qiita.com/manabuishiirb/items/83d675afbf6b4eea90e4
 
-## コンテナ起動スクリプトサンプル
+# コンテナ起動スクリプトサンプル
 ```
 #!/bin/bash
 docker run --rm  -it --gpus all \
