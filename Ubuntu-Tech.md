@@ -35,3 +35,6 @@ $ cp /etc/skel/.bashrc .
 ```
 $ set -o noclobber
 ```
+
+## shellscriptから.bashrcが読み込まれない原因
+- https://qiita.com/takaram/items/17e739e9b7d4d7b6de42
