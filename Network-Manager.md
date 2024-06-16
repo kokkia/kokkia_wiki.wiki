@@ -25,3 +25,8 @@ $ sudo nmcli device wifi connect $NAME password $PASS
 ```
 $ sudo nmtui
 ```
+
+## network managerの再起動
+```
+$ sudo systemctl restart network-manager
+```
