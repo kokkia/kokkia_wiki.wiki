@@ -38,3 +38,8 @@ $ set -o noclobber
 
 ## shellscriptから.bashrcが読み込まれない原因
 - https://qiita.com/takaram/items/17e739e9b7d4d7b6de42
+
+## graphic boardまわりの問題でGUIがうまく起動しない
+```
+$ sudo systemctl restart gdm3.service
+```
