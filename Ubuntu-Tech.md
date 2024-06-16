@@ -19,6 +19,10 @@ $ git branch | grep {$name} | xargs git branch -d
 
 ## Ubuntuのwifiアイコンが消えてwifiに接続できないときの対処法
 - dual bootの場合、windowsにログインし、wifi off、正常にshutdownした場合に復活した。
+- networkをsystemctlから再起動
+```
+$ sudo systemctl restart network-manager
+```
 
 ## Screenshot
 ```
