@@ -34,7 +34,7 @@ $ service docker restart
 
 ## NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.
 - nvidia-driverを入れ直す
-- driverの再設定
+- それでも直らない場合、driverの再設定
   ```
   $ sudo apt install linux-headers-$(uname -r)
   $ dkms status
