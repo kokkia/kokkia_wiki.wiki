@@ -5,6 +5,7 @@
 - [IV](https://ieee-iv.org/2025/)
 ### 3月
 - [IROS](https://iros2024-abudhabi.org/)
+- [CASE](https://2025.ieeecase.org/)
 ### 4月
 - [SICE](https://sice2025.sice.jp/)
 ### 5月
@@ -13,6 +14,7 @@
 - [CORL](https://www.corl.org/)
 ### 7月
 ### 8月
+- [SII](https://sice-si.org/SII2024/)
 ### 9月
 - [ICRA](https://2025.ieee-icra.org/)
 ### 10月
