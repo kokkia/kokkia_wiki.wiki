@@ -119,3 +119,6 @@ docker run --rm  -it --gpus all \
     ubuntu20_tensorflow:latest
 
 ```
+
+# tensorflow環境の構築
+- [Tensorflow NGC](https://catalog.ngc.nvidia.com/orgs/nvidia/containers/tensorflow)
