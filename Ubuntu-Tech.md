@@ -47,3 +47,16 @@ $ set -o noclobber
 ```
 $ sudo systemctl restart gdm3.service
 ```
+## CPU, memory, GPU確認
+- CPU
+```
+$ cat /proc/cpuinfo
+```
+- Memory
+```
+cat /proc/meminfo
+```
+- GPU
+```
+$ lspci | grep VGA
+```
