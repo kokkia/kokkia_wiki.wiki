@@ -60,3 +60,9 @@ cat /proc/meminfo
 ```
 $ lspci | grep VGA
 ```
+
+## ssh
+- connection refused
+```
+$ sudo service ssh restart
+```
