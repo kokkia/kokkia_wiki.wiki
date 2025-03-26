@@ -66,3 +66,11 @@ $ lspci | grep VGA
 ```
 $ sudo service ssh restart
 ```
+
+## 外部SSDが認識されない場
+- USBの接続先を探す(ex, /dev/sda1)
+```
+$ ls /dev/sda*
+$ sudo ntfsfix /dev/sda1
+```
+- https://qiita.com/minh33/items/dfcfb1e3f81ff7595da9
