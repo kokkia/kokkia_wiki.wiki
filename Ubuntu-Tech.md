@@ -74,7 +74,7 @@ $ sudo service ssh restart
 $ ls /dev/sda*
 $ sudo ntfsfix /dev/sda1
 ```
-- https://qiita.com/minh33/items/dfcfb1e3f81ff7595da9
+- https://qiitacom/minh33/items/dfcfb1e3f81ff7595da9
 
 ### Error mounting system-managede device \dev/sdb1 read superblock on
 \dev/sdb1(udisks-error quark,,0)
@@ -82,5 +82,7 @@ $ sudo ntfsfix /dev/sda1
 $ ls /dev/sda*
 $ sudo fsck -y /dev/sda1
 ```
+## conkeyによるシステムモニタリング
+- https://gihyo.jp/admin/serial/01/ubuntu-recipe/0391
 
 
