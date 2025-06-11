@@ -85,4 +85,17 @@ $ sudo fsck -y /dev/sda1
 ## conkeyによるシステムモニタリング
 - https://gihyo.jp/admin/serial/01/ubuntu-recipe/0391
 
+## ブラウザがロックされた場合の対処
+### google-chrome
+```
+$ cd .config/google-chrome/
+$ rm Singleton*
+```
+
+### chromium
+```
+$ cd snap/chromium/common/chromium/
+$ rm Singleton*
+```
+
 
