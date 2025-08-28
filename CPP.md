@@ -31,3 +31,7 @@ $ bt
 
 # boost
 - https://www.boost.org/
+
+# Ptr
+- コンストラクタ内ではthisはshared_ptrに渡されていないので、this->shared_from_this()は使えない
+- https://qiita.com/ToshiManaPlus1/items/0d12b573a2ee01ece0c4
