@@ -1,6 +1,12 @@
 # Installation
 - https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html
 
+# time
+## unix time確認
+'''
+$ date +%s
+'''
+
 # CMakefiles
 ## 静的ライブラリの作成
 - ament_auto_add_library()
