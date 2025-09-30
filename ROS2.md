@@ -3,9 +3,9 @@
 
 # time
 ## unix time確認
-'''
+```
 $ date +%s
-'''
+```
 
 # CMakefiles
 ## 静的ライブラリの作成
