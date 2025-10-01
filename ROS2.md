@@ -6,6 +6,14 @@
 ```
 $ date +%s
 ```
+## tf2
+- tf_bufferを定義したあとに必ずtf_listenerを定義する
+- tf_listenerのコンストラクタが呼ばれないと、tf_bufferがスタートしない
+```
+tf_buffer_ = std::make_unique<tf2_ros::Buffer>(this->get_clock());
+tf_listener_ = std::make_shared<tf2_ros::TransformListener>(*tf_buffer_);
+```
+- https://docs.ros.org/en/humble/Tutorials/Intermediate/Tf2/Writing-A-Tf2-Listener-Cpp.html
 
 # CMakefiles
 ## 静的ライブラリの作成
