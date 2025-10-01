@@ -29,8 +29,12 @@ $ bt
 - https://qiita.com/arene-calix/items/a08363db88f21c81d351 
 - http://wiki.ros.org/ja/roslaunch/Tutorials/Roslaunch%20Nodes%20in%20Valgrind%20or%20GDB
 
-# boost
+# ライブラリ
+## boost
 - https://www.boost.org/
+
+## CGAL
+- https://doc.cgal.org/latest/Manual/packages.html#PartPolyhedra
 
 # Ptr
 - コンストラクタ内ではthisはshared_ptrに渡されていないので、this->shared_from_this()は使えない
