@@ -6,6 +6,7 @@
 ### 3月
 - [IROS](https://iros2024-abudhabi.org/)
 - [CASE](https://2025.ieeecase.org/)
+- [RO-MAN](https://ro-man2026.org/)
 ### 4月
 - [SICE](https://sice2025.sice.jp/)
 ### 5月
