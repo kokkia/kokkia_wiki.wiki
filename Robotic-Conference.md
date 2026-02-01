@@ -19,6 +19,7 @@
 ### 9月
 - [ICRA](https://2025.ieee-icra.org/)
 ### 10月
+- [AAMAS](https://cyprusconferences.org/aamas2026/)
 ### 11月
 ### 12月
 - [L4DC](https://l4dc.web.ox.ac.uk/home)
