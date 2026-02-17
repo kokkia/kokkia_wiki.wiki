@@ -47,10 +47,9 @@ $ sudo systemctl daemon-reload
 $ sudo systemctl restart docker
 ```
 - docker: Error response from daemon: could not select device driver "" with capabilities: [[gpu]].
+
 ## ubuntu24
 nvidia-container-toolkitを入れ直す
-```
-
 ```
 $ curl -fsSL https://nvidia.github.io/libnvidia-container/gpgkey | sudo gpg --dearmor -o /usr/share/keyrings/nvidia-container-toolkit-keyring.gpg
 $ curl -s -L https://nvidia.github.io/libnvidia-container/stable/deb/nvidia-container-toolkit.list | \
