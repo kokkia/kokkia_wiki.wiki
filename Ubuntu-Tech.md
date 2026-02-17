@@ -76,6 +76,12 @@ $ sudo ntfsfix /dev/sda1
 ```
 - https://qiitacom/minh33/items/dfcfb1e3f81ff7595da9
 
+### Error mounting system-managede device \dev/sdb1 read superblock on
+\dev/sdb1(udisks-error quark,,0)
+```
+$ ls /dev/sda*
+$ sudo fsck -y /dev/sda1
+```
 ## 外部SSDの接続先確認コマンド
 ```
 $ lsusb # 識別名
@@ -83,13 +89,6 @@ $ lsblk # マウント先確認(ex, /dev/sda, /dev/sdb)
 $ sudo fdisk -l # 物理情報
 ``` 
 
-
-### Error mounting system-managede device \dev/sdb1 read superblock on
-\dev/sdb1(udisks-error quark,,0)
-```
-$ ls /dev/sda*
-$ sudo fsck -y /dev/sda1
-```
 ## conkeyによるシステムモニタリング
 - https://gihyo.jp/admin/serial/01/ubuntu-recipe/0391
 
