@@ -29,3 +29,6 @@ $ sudo apt install vlc
 
 ## Markdown
 - [typora](https://typora.io/#)
+
+## ターミナルソフト
+- Rlogin
