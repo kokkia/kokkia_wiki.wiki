@@ -29,7 +29,7 @@ hostのターミナルで
 ```
 $ xhost +local:root
 ```
-.xprofileに記述すればデフォルトで起動できる
+**.xprofileに記述すればデフォルトで起動できる**
 https://wiki.archlinux.jp/index.php/Xprofile
 
 # GPU関連
