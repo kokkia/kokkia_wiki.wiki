@@ -30,6 +30,7 @@ hostのターミナルで
 $ xhost +local:root
 ```
 .xprofileに記述すればデフォルトで起動できる
+https://wiki.archlinux.jp/index.php/Xprofile
 
 # GPU関連
 - Dockerfileのcuda version >= host PCのcuda versionにしないとnvidia-smiが表示されない
