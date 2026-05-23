@@ -40,6 +40,9 @@ $ service docker restart
   $ dkms status
   $ sudo prime-select nvidia
   ```
+- それでも治らない場合
+BIOSでSecure boot off
+もともと、Ubuntu環境だとSecure boot offのほうが良さそう
 参考
 - https://takayama-rado.com/articles/update_nvidia_0.html
 　
